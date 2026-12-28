@@ -1,4 +1,4 @@
-# Smartcoder Cashflow Management System
+# Smartcoder Simple Personal Cashflow Management System
 
 A lightweight, browser-based cashflow tracker for recording income and
 expenses, viewing transaction history, and monitoring basic financial
@@ -42,24 +42,20 @@ data is currently held in memory and is not saved permanently.
     adapt the dashboard to smaller screens.
 
 ## Technologies Used
-
-  -----------------------------------------------------------------------
-  Technology                          Purpose
-  ----------------------------------- -----------------------------------
-  HTML5                               Page structure, dashboard sections,
+  HTML5:                              Page structure, dashboard sections,
                                       form controls, and transaction
                                       table
 
-  CSS3                                Layout, styling, visual states, and
+  CSS3:                               Layout, styling, visual states, and
                                       responsive behaviour
 
-  JavaScript (Vanilla)                Form handling, DOM updates,
+  JavaScript (Vanilla):                Form handling, DOM updates,
                                       validation, transaction management,
                                       and calculations
 
-  Browser Intl API                    Formatting monetary values as
+  Browser Intl API:                    Formatting monetary values as
                                       Nigerian Naira
-  -----------------------------------------------------------------------
+  
 
 No front-end framework, external JavaScript library, backend service, or
 database is currently required.
@@ -219,4 +215,5 @@ modify, or redistribute its contents.
 ## Acknowledgement
 
 **Smartcoder Digital Academy**\
-Cashflow Management System
+Simple Personal Cashflow Management System
+
