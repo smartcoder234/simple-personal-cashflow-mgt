@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smartcoder | Cashflow Management</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="cashflow.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Dashboard Header -->
+        <header class="header">
+            <div class="brand">
+                <h1>Smartcoder</h1>
+                <p>Cashflow Management System</p>
+            </div>
+
+            <button type="button" id="toggleBtn" class="btn btn-primary">
+                + Add Transaction
+            </button>
+        </header>
+
+
+        <!-- Dashboard Introduction -->
+        <section class="welcome-section">
+            <div>
+                <h2>Financial Overview</h2>
+                <p>Monitor your income, expenses and financial balance.</p>
+            </div>
+        </section>
+
+
+        <!-- Financial Summary Cards -->
+        <section class="summary-grid">
+
+            <div class="summary-card income-card">
+                <div class="card-icon">↗</div>
+                <div>
+                    <p>Total Income</p>
+                    <h2 id="totalIncome">&#8358;0.00</h2>
+                    <span>Money received</span>
+                </div>
+            </div>
+
+            <div class="summary-card expense-card">
+                <div class="card-icon">↘</div>
+                <div>
+                    <p>Total Expenses</p>
+                    <h2 id="totalExpense">&#8358;0.00</h2>
+                    <span>Money spent</span>
+                </div>
+            </div>
+
+            <div class="summary-card balance-card">
+                <div class="card-icon">&#8358;</div>
+                <div>
+                    <p>Net Balance</p>
+                    <h2 id="netBalance">&#8358;0.00</h2>
+                    <span>Income minus expenses</span>
+                </div>
+            </div>
+
+        </section>
+
+<!-- Transaction Form -->
+<section class="form-section">
+
+    <div class="section-heading">
+        <div>
+            <h2>Record Transaction</h2>
+            <p>Add a new income or expense record.</p>
+        </div>
+    </div>
+
+    <form id="form" class="transaction-form hide">
+
+    <!-- Form fields -->
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label for="name">Transaction Name</label>
+            <input type="text" id="name" placeholder="e.g. Monthly Salary" required>
+        </div>
+
+        <div class="form-group">
+            <label for="type">Cashflow Type</label>
+            <select id="type" required>
+                <option value="income">Income</option>
+                <option value="expense">Expenses</option>
+            </select>
+        </div>
+
+        <div class="form-group hide" id="exp">
+            <label for="expCat">Expense Category</label>
+            <select id="expCat">
+                <option value="Household">Household</option>
+                <option value="Utility">Utility</option>
+                <option value="Rent">Rent</option>
+                <option value="Car">Car</option>
+                <option value="Transportation">Transportation</option>
+                <option value="Education">Education</option>
+                <option value="Healthcare">Healthcare</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <div class="form-group" id="inc">
+            <label for="incCat">Income Category</label>
+            <select id="incCat">
+                <option value="Salary">Salary</option>
+                <option value="Investment">Investment</option>
+                <option value="Dividend">Dividend</option>
+                <option value="Side hustle">Side hustle</option>
+                <option value="Business">Business</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="amount">Amount (&#8358;)</label>
+            <input type="number" id="amount" placeholder="Enter amount"
+                   min="0.01" step="0.01" required>
+        </div>
+
+    </div>
+
+    <!-- Action buttons: below all form fields -->
+    <div class="form-actions">
+        <button type="submit" id="submitBtn" class="btn btn-primary">
+            Save Transaction
+        </button>
+
+        <button type="button" id="cancelBtn" class="btn btn-light">
+            Cancel
+        </button>
+    </div>
+
+</form>
+
+</section>
+
+
+        <!-- Transaction History -->
+        <section class="transaction-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Transaction History</h2>
+                    <p>View and manage your financial transactions.</p>
+                </div>
+
+                <span class="transaction-count" id="transactionCount">
+                    0 Transactions
+                </span>
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Transaction Name</th>
+                            <th>Cashflow Type</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="output">
+                        <tr id="emptyState">
+                            <td colspan="5" class="empty-state">
+                                No transactions recorded yet.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Smartcoder Digital Academy. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
