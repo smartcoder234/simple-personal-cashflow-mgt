@@ -214,6 +214,6 @@ modify, or redistribute its contents.
 
 ## Acknowledgement
 
-**Smartcoder Digital Academy**\
-Simple Personal Cashflow Management System
+**Developed by Smartcoder Digital Academy**\
+Project: Simple Personal Cashflow Management System
 
